@@ -56,7 +56,7 @@ Os projetos usam dados públicos reais (Banco Central, ANP) e dados de empresa f
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/eduardo-haas-ab784b127/) · [eduardo@datenconsultoria.com.br](mailto:eduardo@datenconsultoria.com.br) · Português (nativo) · Inglês (B2)
+[LinkedIn](https://www.linkedin.com/in/eduardo-haas-ab784b127/) · [eduardo@datenconsultoria.com.br](mailto:eduardo@datenconsultoria.com.br) · Português (nativo) · Inglês (B1)
 
 <details>
 <summary><b>English</b></summary>
